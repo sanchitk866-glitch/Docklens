@@ -1,6 +1,7 @@
 # DockLens
 
-![DockLens demo](demo.gif)
+![DockLens demo](https://raw.githubusercontent.com/sanchitk866-glitch/Docklens/main/demo.gif)
+
 Live url - https://docklens-bioedge.streamlit.app/
 A ligand-based surrogate model for binding affinity screening. Paste a SMILES
 string, pick a target (CDK2, AChE, or DPP-4), and get a predicted binding
