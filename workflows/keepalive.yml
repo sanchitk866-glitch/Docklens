@@ -1,0 +1,14 @@
+name: Keep DockLens Awake
+
+on:
+  schedule:
+    # Runs every 10 minutes
+    - cron: '*/10 * * * *'
+  workflow_dispatch: # lets you trigger it manually from the Actions tab too
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping DockLens
+        run: curl -sS https://docklens-bioedge.streamlit.app/ -o /dev/null -w "Status: %{http_code}\n"
